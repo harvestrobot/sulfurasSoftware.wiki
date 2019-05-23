@@ -1,1 +1,1 @@
-This is the wiki for matsforllamas's project.
+This is the wiki for Sulfuras Software's project for a restaurant.
