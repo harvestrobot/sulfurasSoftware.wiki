@@ -16,3 +16,9 @@
 * Attendants: Lucía Calzado
 * Description: We finished the specification for the requirements.
 * Anomalies: Lucía Calzado arrived 10 minutes late.
+
+### ID: 04
+* Day: 15/05/19 at 15:50
+* Attendants: Lucía Calzado
+* Description: We finished the mapping of the use cases and started to plan the iterations. We also started to create the memory for the project that will be given to the client.
+* Anomalies: No one.
