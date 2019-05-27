@@ -22,3 +22,9 @@
 * Attendants: Lucía Calzado
 * Description: We finished the mapping of the use cases and started to plan the iterations. We also started to create the memory for the project that will be given to the client.
 * Anomalies: No one.
+
+### ID: 05
+* Day: 20/05/19 at 12:50
+* Attendants: Lucía Calzado
+* Description: We arranged a team to work on the project and calculated their cost per hour. We also calculated the estimated time and cost the entire project will take.
+* Anomalies: The main computer was updating for half an hour, so we started a bit late.
