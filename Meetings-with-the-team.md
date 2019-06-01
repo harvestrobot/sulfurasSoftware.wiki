@@ -6,25 +6,50 @@
 
 
 ### ID: 02
-* Day:  08/05/19 at 17:05
+* Day:  08/05/19 at 21:05
 * Attendants: Lucía Calzado
 * Description: We finished identifying users and functionalities and started the practice's memory. We've started identifying requirements.
 * Anomalies: No one.
 
 ### ID: 03
-* Day: 10/05/19 at 13:00
+* Day: 10/05/19 at 20:00
 * Attendants: Lucía Calzado
 * Description: We finished the specification for the requirements.
 * Anomalies: Lucía Calzado arrived 10 minutes late.
 
 ### ID: 04
-* Day: 15/05/19 at 15:50
+* Day: 15/05/19 at 19:50
 * Attendants: Lucía Calzado
 * Description: We finished the mapping of the use cases and started to plan the iterations. We also started to create the memory for the project that will be given to the client.
 * Anomalies: No one.
 
 ### ID: 05
-* Day: 20/05/19 at 12:50
+* Day: 20/05/19 at 19:50
 * Attendants: Lucía Calzado
 * Description: We arranged a team to work on the project and calculated their cost per hour. We also calculated the estimated time and cost the entire project will take.
 * Anomalies: The main computer was updating for half an hour, so we started a bit late.
+
+### ID: 06
+* Day: 23/05/19 at 19:30
+* Attendants: Lucía Calzado
+* Description: We have finished the Requirements document and started with the Planification (time for the project, final date and cost).
+* Anomalies: No one.
+
+### ID: 07
+* Day: 25/05/19 at 20:50
+* Attendants: Lucía Calzado
+* Description: We continued the Planification and inside it, finished the cost and the total time for the project, calculating the hours it would take.
+* Anomalies: Metro stopped for 20 minutes so Lucía Calzado arrived late.
+
+### ID: 08
+* Day: 26/05/19 at 19:30
+* Attendants: Lucía Calzado
+* Description: We continued with the Planification document.
+* Anomalies: We realized we didn't compute the hours well, so we had to re-do the total time of the project.
+
+### ID: 09
+* Day: 27/05/19 at 20:45
+* Attendants: Lucía Calzado
+* Description: We finally finished the Planification document and realized that it didn't comply our expectations, so we added an annex to the document to explain the real hours, time and cost.
+* Anomalies: No one.
+
