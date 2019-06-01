@@ -63,3 +63,4 @@
 * Day 29/05/19 from 19:35 to 20:45
 * Attendats: Lucía Calzado
 * Description: We have written the Configuration Management Plan. You can access to it [here](https://drive.google.com/file/d/1tjlYrTRQbVeVkfCT87j2q2LePDAHWlp6/view?usp=sharing) or in the related wiki's page.
+* Anomalies: No one.
