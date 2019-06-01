@@ -7,4 +7,4 @@ This is the document that specifies the requirements and phases of our project.
 * Iterations
 * Phases
 
-You can see the document [here](https://drive.google.com/file/d/1tjlYrTRQbVeVkfCT87j2q2LePDAHWlp6/view?usp=sharing).
+You can see the document [here](https://drive.google.com/file/d/10k2A4X5oB9knUv6WGPTRMZvFa4kpq-IM/view?usp=sharing).
