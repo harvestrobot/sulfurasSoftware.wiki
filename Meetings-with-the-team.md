@@ -50,6 +50,6 @@
 ### ID: 09
 * Day: 27/05/19 at 20:45
 * Attendants: Lucía Calzado
-* Description: We finally finished the Planification document and realized that it didn't comply our expectations, so we added an annex to the document to explain the real hours, time and cost. The final document is [here](https://drive.google.com/file/d/1yh3tsu_y4vwZiRdeSD4vJzeu_Pz5KyZ2/view?usp=sharing)
+* Description: We finally finished the Planification document and realized that it didn't comply our expectations, so we added an annex to the document to explain the real hours, time and cost. The final document is [here](https://drive.google.com/file/d/1yh3tsu_y4vwZiRdeSD4vJzeu_Pz5KyZ2/view?usp=sharing).
 * Anomalies: No one.
 
