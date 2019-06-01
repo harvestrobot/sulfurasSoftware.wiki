@@ -1,1 +1,1 @@
-Sulfuras Software SL.
+All written and developed by Sulfuras Software SL.
