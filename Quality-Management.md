@@ -1,0 +1,1 @@
+The document regarding the quality management is [here](https://drive.google.com/file/d/1VmCMpGoOQZl6G44P2RJAuw_VNPiBTNbH/view?usp=sharing).
