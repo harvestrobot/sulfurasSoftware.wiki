@@ -32,7 +32,7 @@
 ### ID: 06
 * Day: 23/05/19 at 19:30
 * Attendants: Lucía Calzado
-* Description: We have finished the Requirements document and started with the Planification (time for the project, final date and cost).
+* Description: We have finished the Requirements document (you can see it [here](https://drive.google.com/open?id=1tjlYrTRQbVeVkfCT87j2q2LePDAHWlp6)) and started with the Planification (time for the project, final date and cost).
 * Anomalies: No one.
 
 ### ID: 07
@@ -50,6 +50,6 @@
 ### ID: 09
 * Day: 27/05/19 at 20:45
 * Attendants: Lucía Calzado
-* Description: We finally finished the Planification document and realized that it didn't comply our expectations, so we added an annex to the document to explain the real hours, time and cost.
+* Description: We finally finished the Planification document and realized that it didn't comply our expectations, so we added an annex to the document to explain the real hours, time and cost. The final document is [here](https://drive.google.com/file/d/1yh3tsu_y4vwZiRdeSD4vJzeu_Pz5KyZ2/view?usp=sharing)
 * Anomalies: No one.
 
