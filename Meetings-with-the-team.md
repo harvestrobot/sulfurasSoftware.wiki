@@ -54,7 +54,12 @@
 * Anomalies: No one.
 
 ### ID: 10
-* Day: 28/05/19 from 15:30 to 20:34
+* Day: 31/05/19 from 15:30 to 20:34
 * Attendants: Lucía Calzado
 * Description: We finished all the Quality management (document [here](https://drive.google.com/file/d/1VmCMpGoOQZl6G44P2RJAuw_VNPiBTNbH/view?usp=sharing)) and processes, as well as the processes (document [here](https://drive.google.com/file/d/1ojJLMQbl-DuXDGwkxfuX6f7RUGFzdPpy/view?usp=sharing)) for the maturity level document ([here](https://drive.google.com/file/d/1MfXEHsjEOFyp9ym6bkStrJ9oj2TWwTQT/view?usp=sharing)) of the company.
 * Anomalies: No one.
+
+### ID: 11
+* Day 29/05/19 from 19:35 to 20:45
+* Attendats: Lucía Calzado
+* Description: We have written the Configuration Management Plan. You can access to it [here](https://drive.google.com/file/d/1tjlYrTRQbVeVkfCT87j2q2LePDAHWlp6/view?usp=sharing) or in the related wiki's page.
