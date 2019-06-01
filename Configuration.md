@@ -1,0 +1,1 @@
+This is the page for the Configuration Management Plan we are using for our software. You can see the document [here](https://drive.google.com/file/d/1tjlYrTRQbVeVkfCT87j2q2LePDAHWlp6/view?usp=sharing).
