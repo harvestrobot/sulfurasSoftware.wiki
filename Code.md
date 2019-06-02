@@ -1,1 +1,2 @@
 Although the code we have generated is here, on our repository, you can also download it from [here](https://drive.google.com/drive/folders/1TsYQQ3m9OisSZ743vscbAaOgt-wiIUnR?usp=sharing).
+Or, if you prefer, the [Maven project](https://drive.google.com/drive/folders/1rPq08B-CE9Uq0CzbaOF3rJf5R3HoZNRF?usp=sharing).
