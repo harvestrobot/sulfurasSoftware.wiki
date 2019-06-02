@@ -76,3 +76,23 @@
 * Attendants: Lucía Calzado
 * Description: We finished the Visual Paradigm designs and created all the code related to them.
 * Anomalies: No one.
+
+### ID: 14
+* Day: 31/05/19 from 20:30 to 22:55
+* Attendants: Lucía Calzado
+* Description: We have created the testing tables to test the generated code before.
+* Anomalies: No one.
+
+### ID: 15
+* Day: 01/06/19 from 9:34 to 13:15
+* Attendants: Lucía Calzado
+* Description: We have uploaded the code to GitHub following the UDP process, with the Git plugin for Eclipse.
+* Anomalies: Eclipse was not working, so we had to reinstall jdk and jre again. Even with that, it wouldn't start. We spent 1 hour and a half wondering and trying to solve the problem, then we finally did... But we don't know what was the cause of the crashes.
+
+### ID: 16
+* Day 02/06/19
+* Attendants: Lucía Calzado
+* Description: We have finished everything and uploaded every document to this wiki. We think the project is finished.
+* Anomalies: No one.
+
+~
