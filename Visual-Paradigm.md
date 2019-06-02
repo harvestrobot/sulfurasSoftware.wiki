@@ -1,0 +1,2 @@
+These are all the diagrams from Visual Paradigm, regarding the analysis and design parts of the process.
+You can see them [here](https://drive.google.com/drive/folders/1TrkUfy9ChYrNinPxcuC3kNe1wpoK4wPG?usp=sharing).
