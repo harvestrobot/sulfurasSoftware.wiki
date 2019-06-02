@@ -60,7 +60,19 @@
 * Anomalies: No one.
 
 ### ID: 11
-* Day 29/05/19 from 19:35 to 20:45
+* Day: 29/05/19 from 19:35 to 20:45
 * Attendats: Lucía Calzado
 * Description: We have written the Configuration Management Plan. You can access to it [here](https://drive.google.com/file/d/1tjlYrTRQbVeVkfCT87j2q2LePDAHWlp6/view?usp=sharing) or in the related wiki's page.
 * Anomalies: Lucía Calzado got sick and had to leave earlier than expected.
+
+### ID: 12
+* Day: 30/05/19 from 19:30 to 22:05
+* Attendants: Lucía Calzado
+* Description: We started the Visual Paradigm designs and installed Maven.
+* Anomalies: We spent +2 more hours wondering why Maven wasn't working properly.
+
+### ID: 13
+* Day: 31/05/19 from 16:03 to 19:30
+* Attendants: Lucía Calzado
+* Description: We finished the Visual Paradigm designs and created all the code related to them.
+* Anomalies: No one.
