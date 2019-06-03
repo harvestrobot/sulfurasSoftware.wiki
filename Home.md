@@ -7,4 +7,5 @@ This project is developed by _The Legion_, composed by:
 * Rick Astley
 
 More information about us in our [website](https://sites.google.com/view/sulfurassoftware/home).
+
 This is an university project. Sulfuras Software doesn't exist as a company.
